@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "dark-country-boy"
+version = "1.0.0"
+description = "Dark Country Boy — Independent artist with 70 albums, 1481 songs. Stream on Spotify and Apple Music."
+readme = "README.md"
+requires-python = ">=3.6"
+license = {text = "MIT"}
+authors = [{name = "Dark Country Boy", email = "music@darkcountryboy.net"}]
+keywords = ["dark country", "outlaw country", "americana", "dark blues", "gothic country", "music", "streaming"]
+classifiers = [
+    "Topic :: Multimedia :: Sound/Audio",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://darkcountryboy.net"
+Spotify = "https://open.spotify.com/artist/4TQMuCjeTbhqvPinWKqRAv"
+"Apple Music" = "https://music.apple.com/us/artist/dark-country-boy/1818551005"
+"Dark Country Music" = "https://darkcountrymusic.net"
+"Gothic Country" = "https://gothiccountrymusic.com"
+"Dark Americana" = "https://darkamericana.net"
